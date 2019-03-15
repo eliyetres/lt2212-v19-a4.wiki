@@ -26,10 +26,11 @@
 	4. Use Adam optimizer
 
 6. __Train__
-	1. Write a script for trianing the…
-		1. Translation model.
-		2. Language model.
-	2. *BONUS*:
+	1. Write a script for training the…                    
+		1. Language model. The model is trained from English to French. 
+		2. Translation model. We should try to predict from French to English.
+        2. We need to go through every word in the vocab and find the one that maximizes the output and put that in the n-gram.
+	3. *BONUS*:
 		1. Add a command-line option during training that pushes everything over to the GPU once training starts. 
 7. __Test__
 	1. Have no idea what to do here yet
